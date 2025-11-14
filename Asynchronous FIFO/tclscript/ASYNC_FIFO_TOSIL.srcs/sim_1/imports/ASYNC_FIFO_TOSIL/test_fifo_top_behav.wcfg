@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="async_fifo_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="async_fifo_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="4310000001fs"></ZoomEndTime>
+      <Cursor1Time time="1000000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="120"></NameColumnWidth>
+      <ValueColumnWidth column_width="60"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="24" />
+   <wvobject fp_name="/async_fifo_tb/reset_n" type="logic">
+      <obj_property name="ElementShortName">reset_n</obj_property>
+      <obj_property name="ObjectShortName">reset_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/wr_clk" type="logic">
+      <obj_property name="ElementShortName">wr_clk</obj_property>
+      <obj_property name="ObjectShortName">wr_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/wr_en" type="logic">
+      <obj_property name="ElementShortName">wr_en</obj_property>
+      <obj_property name="ObjectShortName">wr_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/rd_clk" type="logic">
+      <obj_property name="ElementShortName">rd_clk</obj_property>
+      <obj_property name="ObjectShortName">rd_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/rd_en" type="logic">
+      <obj_property name="ElementShortName">rd_en</obj_property>
+      <obj_property name="ObjectShortName">rd_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/data_in" type="array">
+      <obj_property name="ElementShortName">data_in[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/data_out" type="array">
+      <obj_property name="ElementShortName">data_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/fifo_count" type="array">
+      <obj_property name="ElementShortName">fifo_count[8:0]</obj_property>
+      <obj_property name="ObjectShortName">fifo_count[8:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/a" type="array">
+      <obj_property name="ElementShortName">a[7:0]</obj_property>
+      <obj_property name="ObjectShortName">a[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/fifo_full" type="logic">
+      <obj_property name="ElementShortName">fifo_full</obj_property>
+      <obj_property name="ObjectShortName">fifo_full</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/fifo_empty" type="logic">
+      <obj_property name="ElementShortName">fifo_empty</obj_property>
+      <obj_property name="ObjectShortName">fifo_empty</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/test_cnt" type="array">
+      <obj_property name="ElementShortName">test_cnt[3:0]</obj_property>
+      <obj_property name="ObjectShortName">test_cnt[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/error_cnt" type="array">
+      <obj_property name="ElementShortName">error_cnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">error_cnt[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/fptr_wr_data" type="array">
+      <obj_property name="ElementShortName">fptr_wr_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fptr_wr_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/fptr_rd_data" type="array">
+      <obj_property name="ElementShortName">fptr_rd_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fptr_rd_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/g" type="array">
+      <obj_property name="ElementShortName">g[31:0]</obj_property>
+      <obj_property name="ObjectShortName">g[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/g2" type="array">
+      <obj_property name="ElementShortName">g2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">g2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/h" type="array">
+      <obj_property name="ElementShortName">h[31:0]</obj_property>
+      <obj_property name="ObjectShortName">h[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/j" type="array">
+      <obj_property name="ElementShortName">j[31:0]</obj_property>
+      <obj_property name="ObjectShortName">j[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/golden" type="logic">
+      <obj_property name="ElementShortName">golden</obj_property>
+      <obj_property name="ObjectShortName">golden</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/expected" type="logic">
+      <obj_property name="ElementShortName">expected</obj_property>
+      <obj_property name="ObjectShortName">expected</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_fifo_tb/ADDR_WIDTH" type="array">
+      <obj_property name="ElementShortName">ADDR_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ADDR_WIDTH[31:0]</obj_property>
+   </wvobject>
+</wave_config>
